@@ -1,6 +1,6 @@
 # Welcome to My GitHub Profile! 👋
 
-I am a Le Wagon alumnus who completed a Data Science | AI bootcamp and and intensive training in data engineering. I am working on hands-on projects to build my knowledge in this field. Transitioning from a dedicated science educator to a passionate data engineer, I bring a unique perspective that combines analytical rigor with effective communication.
+I am a Le Wagon alumni who completed a Data Science | AI bootcamp and and an  intensive training in data engineering. I am working on hands-on projects to build my knowledge in this field. Transitioning from a dedicated science educator to a passionate data engineer, I bring a unique perspective that combines analytical rigor with effective communication.
 
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -16,7 +16,7 @@ I am a Le Wagon alumnus who completed a Data Science | AI bootcamp and and inten
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 ## 🎓 Education & Certifications
-- **Master's in Physical Chemistry** — [Université], [année]
+- **Master's in PhysicS AND Chemistry** — Université de montpellier, 2014
 - **Data Engineering, TechnofuturTIC**  
   Focus: ETL, Medallion architecture, Business Intelligence
 - **Le Wagon Data Science Bootcamp**  
