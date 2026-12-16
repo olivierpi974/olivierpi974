@@ -17,10 +17,10 @@ I am a Le Wagon alumni who completed a Data Science | AI bootcamp and and an  in
 
 ## 🎓 Education & Certifications
 - **Master's in PhysicS AND Chemistry** — Université de montpellier, 2014
-- **Data Engineering, TechnofuturTIC**  
+- **Data Engineering, TechnofuturTIC**  - May 2026
   Focus: ETL, Medallion architecture, Business Intelligence
-- **Le Wagon Data Science Bootcamp**  
-  Focus: data visualization, Python, SQL, Machine Learning, Deep Learning — September 2024
+- **Le Wagon Data Science Bootcamp**   - September 2024
+  Focus: data visualization, Python, SQL, Machine Learning, Deep Learning 
 - **PL-300 (Power BI Data Analyst)** — In progress
   
 ## 📝 Main Projects
